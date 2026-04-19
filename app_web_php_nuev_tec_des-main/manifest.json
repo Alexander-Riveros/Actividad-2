@@ -1,0 +1,21 @@
+{
+  "name": "Zay eCommerce",
+  "short_name": "Zay",
+  "start_url": "/app_web_php_nuev_tec_des-main/",
+  "scope": "/app_web_php_nuev_tec_des-main/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#28a745",
+  "icons": [
+    {
+      "src": "/app_web_php_nuev_tec_des-main/assets/landing/img/apple-icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/app_web_php_nuev_tec_des-main/assets/landing/img/apple-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
